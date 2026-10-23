@@ -1,0 +1,38 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding: 0.25rem;
+}
+
+.status-bar .window-controls {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background: var(--color-shine);
+  border-radius: 100rem;
+  border: 0.125rem solid var(--color-focus);
+  transition: scale 0.2s ease-in-out;
+  z-index: 10001;
+}
+
+.status-bar .window-controls:hover {
+  scale: 1.2;
+}
+
+.status-bar .window-controls button {
+  width: 0.75rem;
+  aspect-ratio: 1;
+  background: var(--color);
+  border-radius: 100%;
+  border: none;
+  cursor: pointer;
+  transition: scale 0.2s ease-in-out;
+}
+
+.status-bar .window-controls button:hover {
+  scale: 1.5;
+}
+

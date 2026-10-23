@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Crumbs by BashBrunch</title>
+  <meta name="description" content="A minimal powerful harness fully running on Bash!">
+
+  <meta property="og:url" content="https://bashbrunch.attaditya.space/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BashBrunch">
+  <meta property="og:description" content="A minimal powerful harness fully running on Bash!">
+  <meta property="og:image" content="https://bashbrunch.attaditya.space/preview.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:domain" content="https://bashbrunch.attaditya.space/">
+  <meta property="twitter:url" content="https://bashbrunch.attaditya.space/">
+  <meta name="twitter:title" content="BashBrunch">
+  <meta name="twitter:description" content="A minimal powerful harness fully running on Bash!">
+  <meta name="twitter:image" content="https://bashbrunch.attaditya.space/preview.png">
+
+  <link rel="shortcut icon" href="favicon.ico" type="image/png">
+  <link rel="stylesheet" href="/styles/base.css">
+
+  <script src="/scripts/native.js"></script>
+  <script src="/scripts/main.js"></script>
+</head>
+
+<body>
+  <div id="splash" class="splash drag-zone">
+    <div class="loading" style="animation-delay: 0.0s;"></div>
+    <div class="loading" style="animation-delay: 0.5s;"></div>
+    <div class="loading" style="animation-delay: 1.0s;"></div>
+    <div class="loading" style="animation-delay: 1.5s;"></div>
+
+    <div class="branding">
+      <img src="/assets/logo.png" alt="Crumbs Logo">
+      <h1>Crumbs</h1>
+    </div>
+    
+    <div class="bashbrunch-branding">
+      Powered by
+
+      <div class="logo">
+        <img src="/assets/bashbrunch.png" alt="BashBrunch Logo" class="logo">
+      </div>
+
+      <div class="text">
+        Bash<br>Brunch
+      </div>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <div class="window-controls drag-zone">
+      <button style="--color: var(--color-failure);" onclick="nativeClose()" aria-label="Close"></button>
+      <button style="--color: var(--color-success);" onclick="nativeToggleFullscreen()" aria-label="Toggle Fullscreen"></button>
+    </div>
+  </div>
+</body>
+
+</html>

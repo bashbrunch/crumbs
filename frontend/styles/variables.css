@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap");
+
+:root {
+  --color-focus: #E79F3D;
+  --color-prime: #FFE7A5;
+  --color-hyped: #FFE8C9;
+  --color-shade: #5C4033;
+  --color-shine: #FFF8E7;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-failure: #e72424;
+  --color-success: #89c159;
+  --color-warning: #f4ec9a;
+  --font-mono: "JetBrains Mono", monospace;
+}
+

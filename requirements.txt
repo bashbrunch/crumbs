@@ -1,0 +1,10 @@
+bottle==0.13.5
+proxy_tools==0.1.0
+pyobjc-core==13.1
+pyobjc-framework-Cocoa==13.1
+pyobjc-framework-Quartz==13.1
+pyobjc-framework-Security==13.1
+pyobjc-framework-UniformTypeIdentifiers==13.1
+pyobjc-framework-WebKit==13.1
+pywebview==6.2.1
+typing_extensions==4.16.0
