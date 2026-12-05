@@ -2,7 +2,16 @@
   display: flex;
   align-items: center;
   justify-content: start;
-  padding: 0.25rem;
+  padding: 0.25rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  gap: 1rem;
+  width: 100%;
+}
+
+html:not(:has(.status-bar *:hover)):has(.status-bar:hover) {
+  background: #FFFFFF33;
 }
 
 .status-bar .window-controls {
@@ -34,5 +43,13 @@
 
 .status-bar .window-controls button:hover {
   scale: 1.5;
+}
+
+.status-bar div:not(.window-controls) {
+  pointer-events: none;
+}
+
+.status-bar *:not(div) {
+  pointer-events: auto;
 }
 

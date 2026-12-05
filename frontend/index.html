@@ -25,7 +25,9 @@
   <link rel="stylesheet" href="/styles/base.css">
 
   <script src="/scripts/native.js"></script>
-  <script src="/scripts/main.js"></script>
+  <script src="/scripts/splash.js"></script>
+  <script src="/scripts/pages.js"></script>
+  <script src="/scripts/main.js" defer></script>
 </head>
 
 <body>
@@ -39,7 +41,7 @@
       <img src="/assets/logo.png" alt="Crumbs Logo">
       <h1>Crumbs</h1>
     </div>
-    
+
     <div class="bashbrunch-branding">
       Powered by
 
@@ -53,12 +55,78 @@
     </div>
   </div>
 
-  <div class="status-bar">
-    <div class="window-controls drag-zone">
+  <div class="status-bar drag-zone">
+    <div class="window-controls">
       <button style="--color: var(--color-failure);" onclick="nativeClose()" aria-label="Close"></button>
-      <button style="--color: var(--color-success);" onclick="nativeToggleFullscreen()" aria-label="Toggle Fullscreen"></button>
+      <button style="--color: var(--color-success);" onclick="nativeToggleFullscreen()"
+        aria-label="Toggle Fullscreen"></button>
+    </div>
+
+    <button class="button" onclick="gotoPage('home')">
+      Home
+    </button>
+
+    <div class="tabs-bar">
+      <button id="tab-1" class="button" onclick="gotoPage('tab-1')" disabled>1</button>
+      <button id="tab-2" class="button" onclick="gotoPage('tab-2')" disabled>2</button>
+      <button id="tab-3" class="button" onclick="gotoPage('tab-3')" disabled>3</button>
+      <button id="tab-4" class="button" onclick="gotoPage('tab-4')" disabled>4</button>
+      <button id="tab-5" class="button" onclick="gotoPage('tab-5')" disabled>5</button>
+      <button id="tab-6" class="button" onclick="gotoPage('tab-6')" disabled>6</button>
     </div>
   </div>
+
+  <div class="page-templates">
+    <div id="template-home" class="home">
+      <div class="cta">
+        <div class="cta-image outlined">
+          <img src="/assets/remote.png" alt="Use Remotely">
+        </div>
+
+        <div class="cta-content">
+          <h1>Use Remotely</h1>
+
+          <p>
+            With Prompt Mode, send prompts from this machine, and with Receiver Mode, receive prompts from other devices
+            to operate BashBrunch here.
+          </p>
+        </div>
+
+        <div class="cta-actions">
+          <button class="button">
+            Prompt Mode
+          </button>
+
+          <button class="button">
+            Receiver Mode
+          </button>
+        </div>
+      </div>
+
+      <div class="cta">
+        <div class="cta-image outlined">
+          <img src="/assets/proxy.png" alt="Use Remotely">
+        </div>
+
+        <div class="cta-content">
+          <h1>Start Proxying</h1>
+
+          <p>
+            Act as a small data center by using your machine as a AI Proxy that can be used by other devices to generate
+            responses of their prompts.
+          </p>
+        </div>
+
+        <div class="cta-actions">
+          <button class="button">
+            Proxy Mode
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content"></main>
 </body>
 
 </html>
