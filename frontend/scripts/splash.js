@@ -12,17 +12,7 @@ function checkSplashRequirement() {
   }
 
   setTimeout(() => {
-    $splash.animate([
-      { opacity: 1, background: 'var(--color-shine)' },
-      { opacity: 0, background: 'transparent' },
-    ], {
-      duration: 1500,
-      fill: 'forwards',
-    });
-
-    setTimeout(() => {
-      $splash.remove();
-    }, 1600);
+    $splash.classList.remove("active");
   }, 2000);
 }
 

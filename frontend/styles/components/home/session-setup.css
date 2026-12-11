@@ -1,0 +1,18 @@
+.session-setup {
+  display: flex;
+  flex-direction: column;
+}
+
+.session-setup h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--color-focus);
+}
+
+.session-setup .configs {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+

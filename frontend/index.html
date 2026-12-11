@@ -23,6 +23,7 @@
 
   <link rel="shortcut icon" href="favicon.ico" type="image/png">
   <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css" />
 
   <script src="/scripts/native.js"></script>
   <script src="/scripts/splash.js"></script>
@@ -31,14 +32,14 @@
 </head>
 
 <body>
-  <div id="splash" class="splash drag-zone">
+  <div id="splash" class="splash active drag-zone">
     <div class="loading" style="animation-delay: 0.0s;"></div>
     <div class="loading" style="animation-delay: 0.5s;"></div>
     <div class="loading" style="animation-delay: 1.0s;"></div>
     <div class="loading" style="animation-delay: 1.5s;"></div>
 
     <div class="branding">
-      <img src="/assets/logo.png" alt="Crumbs Logo">
+      <img src="/assets/branding/logo.png" alt="Crumbs Logo">
       <h1>Crumbs</h1>
     </div>
 
@@ -46,7 +47,7 @@
       Powered by
 
       <div class="logo">
-        <img src="/assets/bashbrunch.png" alt="BashBrunch Logo" class="logo">
+        <img src="/assets/branding/bashbrunch.png" alt="BashBrunch Logo" class="logo">
       </div>
 
       <div class="text">
@@ -62,9 +63,20 @@
         aria-label="Toggle Fullscreen"></button>
     </div>
 
-    <button class="button" onclick="gotoPage('home')">
-      Home
-    </button>
+    <div class="logo">
+      <img src="/assets/branding/logo.png" alt="Crumbs Logo" class="logo">
+      Crumbs
+    </div>
+
+    <div class="top-action">
+      <button class="button" onclick="gotoPage('home')">
+        <i class="iconoir-home"></i>
+      </button>
+
+      <button class="button" onclick="reloadWindow()">
+        <i class="iconoir-refresh"></i>
+      </button>
+    </div>
 
     <div class="tabs-bar">
       <button id="tab-1" class="button" onclick="gotoPage('tab-1')" disabled>1</button>
@@ -78,48 +90,54 @@
 
   <div class="page-templates">
     <div id="template-home" class="home">
-      <div class="cta">
-        <div class="cta-image outlined">
-          <img src="/assets/remote.png" alt="Use Remotely">
-        </div>
+      <div class="cover drag-zone"></div>
 
-        <div class="cta-content">
-          <h1>Use Remotely</h1>
+      <div class="session-setup">
+        <h1>
+          Session Setup
+        </h1>
 
-          <p>
-            With Prompt Mode, send prompts from this machine, and with Receiver Mode, receive prompts from other devices
-            to operate BashBrunch here.
-          </p>
-        </div>
-
-        <div class="cta-actions">
-          <button class="button">
-            Prompt Mode
-          </button>
-
-          <button class="button">
-            Receiver Mode
-          </button>
+        <div class="configs">
+          <input type="url" class="input" placeholder="Session Host">
+          <input type="text" class="input" placeholder="Session ID">
+          <input type="text" class="input" placeholder="Session Key">
         </div>
       </div>
 
-      <div class="cta">
-        <div class="cta-image outlined">
-          <img src="/assets/proxy.png" alt="Use Remotely">
-        </div>
+      <div class="mode-setup">
+        <h1>
+          Launch Modes
+        </h1>
 
-        <div class="cta-content">
-          <h1>Start Proxying</h1>
+        <div class="mode-selection">
+          <button class="cta button">
+            <div class="cta-image">
+              <img src="/assets/modes/broadcast.png" alt="Use Remotely">
+            </div>
 
-          <p>
-            Act as a small data center by using your machine as a AI Proxy that can be used by other devices to generate
-            responses of their prompts.
-          </p>
-        </div>
+            <div class="cta-content">
+              Prompt Mode
+            </div>
+          </button>
 
-        <div class="cta-actions">
-          <button class="button">
-            Proxy Mode
+          <button class="cta button">
+            <div class="cta-image">
+              <img src="/assets/modes/remote.png" alt="Use Locally">
+            </div>
+
+            <div class="cta-content">
+              Receiver Mode
+            </div>
+          </button>
+
+          <button class="cta button">
+            <div class="cta-image">
+              <img src="/assets/modes/proxy.png" alt="Use Remotely">
+            </div>
+
+            <div class="cta-content">
+              Proxy Mode
+            </div>
           </button>
         </div>
       </div>

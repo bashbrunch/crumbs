@@ -1,7 +1,7 @@
 .bashbrunch-branding {
   position: relative;
   z-index: 10;
-  height: var(--bashbrunch-branding-size);
+  height: calc(var(--bashbrunch-branding-size) * 0.75);
   margin: 0 auto;
   text-align: center;
   display: flex;
@@ -9,13 +9,12 @@
   align-items: center;
   color: var(--color-shade);
   gap: 0.5rem;
-  background: var(--color-hyped);
-  padding: 1rem 2rem;
+  padding: 5rem 10rem;
   box-sizing: content-box;
   border-top-left-radius: 1rem;
   border-top-right-radius: 1rem;
-  border: 0.25rem solid var(--color-focus);
   border-bottom: none;
+  font-size: calc(0.5 * var(--bashbrunch-branding-size));
 }
 
 .bashbrunch-branding .text {

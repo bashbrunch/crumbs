@@ -23,5 +23,5 @@ def setup_window():
   bridge.window = window
 
 def start_window():
-  start(debug=False)
+  start(icon="logo.png")
 

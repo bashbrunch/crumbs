@@ -53,3 +53,27 @@ html:not(:has(.status-bar *:hover)):has(.status-bar:hover) {
   pointer-events: auto;
 }
 
+.status-bar .top-action {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 0.5rem;
+}
+
+.status-bar .logo {
+  height: 1rem;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-prime);
+}
+
+.status-bar .logo img {
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+

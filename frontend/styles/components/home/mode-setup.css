@@ -1,0 +1,65 @@
+.mode-setup {
+  display: flex;
+  flex-direction: column;
+}
+
+.mode-setup h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--color-focus);
+}
+
+.mode-setup .mode-selection {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.mode-setup .mode-selection .cta {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+  border-radius: 1rem !important;
+  --depth: 0.25rem;
+}
+
+.mode-setup .mode-selection .cta .cta-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  --outline-stroke: 0.0625rem;
+  border-radius: inherit;
+}
+
+.mode-setup .mode-selection .cta .cta-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.mode-setup .mode-selection .cta .cta-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 4rem;
+  right: 4rem;
+  bottom: 0;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  background: var(--color-white);
+  color: var(--color-shade);
+  font-size: 0.75rem;
+  font-weight: 300;
+  border: 0.25rem solid var(--color-focus);
+  border-bottom: none;
+  padding: 0.5rem;
+  transition: background 0.2s ease-in-out;
+}
+
+.mode-setup .mode-selection .cta:hover .cta-content {
+  background: var(--color-prime);
+}
+

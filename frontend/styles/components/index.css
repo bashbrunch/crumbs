@@ -1,5 +1,7 @@
-@import "./home.css";
+@import "./home/index.css";
 @import "./button.css";
+@import "./input.css";
 @import "./outlined.css";
 @import "./tabs-bar.css";
+@import "./cover.css";
 
