@@ -28,6 +28,7 @@
   <script src="/scripts/native.js"></script>
   <script src="/scripts/splash.js"></script>
   <script src="/scripts/pages.js"></script>
+  <script src="/scripts/pages/home.js"></script>
   <script src="/scripts/main.js" defer></script>
 </head>
 
@@ -98,9 +99,12 @@
         </h1>
 
         <div class="configs">
-          <input type="url" class="input" placeholder="Session Host">
-          <input type="text" class="input" placeholder="Session ID">
-          <input type="text" class="input" placeholder="Session Key">
+          <input oninput="updateSessionSetupData()" type="url" class="input" placeholder="Session Host"
+            name="session-host">
+          <input oninput="updateSessionSetupData()" type="text" class="input" placeholder="Session ID"
+            name="session-id">
+          <input oninput="updateSessionSetupData()" type="text" class="input" placeholder="Session Key"
+            name="session-key">
         </div>
       </div>
 
@@ -110,7 +114,7 @@
         </h1>
 
         <div class="mode-selection">
-          <button class="cta button">
+          <button class="cta button" disabled>
             <div class="cta-image">
               <img src="/assets/modes/broadcast.png" alt="Use Remotely">
             </div>
@@ -120,7 +124,7 @@
             </div>
           </button>
 
-          <button class="cta button">
+          <button class="cta button" disabled>
             <div class="cta-image">
               <img src="/assets/modes/remote.png" alt="Use Locally">
             </div>
@@ -130,7 +134,7 @@
             </div>
           </button>
 
-          <button class="cta button">
+          <button class="cta button" disabled>
             <div class="cta-image">
               <img src="/assets/modes/proxy.png" alt="Use Remotely">
             </div>

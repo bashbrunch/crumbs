@@ -13,6 +13,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 1rem;
+  padding-top: 0.5rem;
 }
 
 .mode-setup .mode-selection .cta {
@@ -59,7 +60,7 @@
   transition: background 0.2s ease-in-out;
 }
 
-.mode-setup .mode-selection .cta:hover .cta-content {
+.mode-setup .mode-selection .cta:not(:disabled):hover .cta-content {
   background: var(--color-prime);
 }
 
